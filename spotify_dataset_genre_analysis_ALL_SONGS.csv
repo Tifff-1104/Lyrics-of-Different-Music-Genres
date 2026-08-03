@@ -1,0 +1,121 @@
+genre,category_type,rank,category,score,songs_analyzed
+hip hop,top_category,1,swearing_terms,0.0079,285186
+hip hop,top_category,2,speaking,0.0072,285186
+hip hop,top_category,3,friends,0.0071,285186
+hip hop,top_category,4,violence,0.0063,285186
+hip hop,top_category,5,pain,0.0061,285186
+hip hop,top_category,6,movement,0.0061,285186
+hip hop,top_category,7,listen,0.0059,285186
+hip hop,top_category,8,children,0.0056,285186
+hip hop,top_category,9,body,0.0056,285186
+hip hop,top_category,10,optimism,0.0056,285186
+hip hop,emotion,1,positive_emotion,0.0085,285186
+hip hop,emotion,2,negative_emotion,0.0124,285186
+pop,top_category,1,friends,0.0102,27494
+pop,top_category,2,love,0.0095,27494
+pop,top_category,3,optimism,0.009,27494
+pop,top_category,4,speaking,0.0076,27494
+pop,top_category,5,affection,0.0072,27494
+pop,top_category,6,pain,0.0071,27494
+pop,top_category,7,children,0.0065,27494
+pop,top_category,8,body,0.0062,27494
+pop,top_category,9,violence,0.006,27494
+pop,top_category,10,listen,0.006,27494
+pop,emotion,1,positive_emotion,0.0124,27494
+pop,emotion,2,negative_emotion,0.0128,27494
+rock,top_category,1,pain,0.0074,60447
+rock,top_category,2,friends,0.0074,60447
+rock,top_category,3,speaking,0.0073,60447
+rock,top_category,4,love,0.0069,60447
+rock,top_category,5,violence,0.0066,60447
+rock,top_category,6,body,0.0066,60447
+rock,top_category,7,optimism,0.0065,60447
+rock,top_category,8,listen,0.0062,60447
+rock,top_category,9,children,0.0058,60447
+rock,top_category,10,movement,0.0054,60447
+rock,emotion,1,positive_emotion,0.0097,60447
+rock,emotion,2,negative_emotion,0.0144,60447
+jazz,top_category,1,friends,0.0082,6517
+jazz,top_category,2,optimism,0.0075,6517
+jazz,top_category,3,speaking,0.0075,6517
+jazz,top_category,4,love,0.0075,6517
+jazz,top_category,5,listen,0.0067,6517
+jazz,top_category,6,children,0.0059,6517
+jazz,top_category,7,pain,0.0058,6517
+jazz,top_category,8,affection,0.0056,6517
+jazz,top_category,9,movement,0.0055,6517
+jazz,top_category,10,body,0.0054,6517
+jazz,emotion,1,positive_emotion,0.0103,6517
+jazz,emotion,2,negative_emotion,0.0114,6517
+blues,top_category,1,children,0.0134,763
+blues,top_category,2,friends,0.0108,763
+blues,top_category,3,family,0.0104,763
+blues,top_category,4,love,0.009,763
+blues,top_category,5,optimism,0.0087,763
+blues,top_category,6,youth,0.0082,763
+blues,top_category,7,speaking,0.0075,763
+blues,top_category,8,affection,0.0074,763
+blues,top_category,9,violence,0.0064,763
+blues,top_category,10,pain,0.0061,763
+blues,emotion,1,positive_emotion,0.0119,763
+blues,emotion,2,negative_emotion,0.014,763
+folk,top_category,1,friends,0.0077,5544
+folk,top_category,2,listen,0.0069,5544
+folk,top_category,3,speaking,0.0068,5544
+folk,top_category,4,love,0.0068,5544
+folk,top_category,5,optimism,0.0067,5544
+folk,top_category,6,children,0.0064,5544
+folk,top_category,7,music,0.0057,5544
+folk,top_category,8,body,0.0056,5544
+folk,top_category,9,movement,0.0054,5544
+folk,top_category,10,pain,0.0054,5544
+folk,emotion,1,positive_emotion,0.01,5544
+folk,emotion,2,negative_emotion,0.0113,5544
+country,top_category,1,friends,0.0104,7978
+country,top_category,2,children,0.0087,7978
+country,top_category,3,love,0.0081,7978
+country,top_category,4,optimism,0.0081,7978
+country,top_category,5,speaking,0.007,7978
+country,top_category,6,affection,0.0065,7978
+country,top_category,7,listen,0.0065,7978
+country,top_category,8,family,0.0056,7978
+country,top_category,9,movement,0.0055,7978
+country,top_category,10,music,0.0054,7978
+country,emotion,1,positive_emotion,0.0115,7978
+country,emotion,2,negative_emotion,0.0122,7978
+soul,top_category,1,friends,0.0134,6382
+soul,top_category,2,love,0.0127,6382
+soul,top_category,3,optimism,0.012,6382
+soul,top_category,4,affection,0.0103,6382
+soul,top_category,5,children,0.0093,6382
+soul,top_category,6,speaking,0.0082,6382
+soul,top_category,7,family,0.0067,6382
+soul,top_category,8,pain,0.0066,6382
+soul,top_category,9,youth,0.0063,6382
+soul,top_category,10,giving,0.0057,6382
+soul,emotion,1,positive_emotion,0.0153,6382
+soul,emotion,2,negative_emotion,0.0117,6382
+electronic,top_category,1,speaking,0.0075,6111
+electronic,top_category,2,friends,0.0074,6111
+electronic,top_category,3,pain,0.0071,6111
+electronic,top_category,4,violence,0.007,6111
+electronic,top_category,5,love,0.007,6111
+electronic,top_category,6,body,0.0068,6111
+electronic,top_category,7,optimism,0.0063,6111
+electronic,top_category,8,listen,0.0062,6111
+electronic,top_category,9,movement,0.0058,6111
+electronic,top_category,10,children,0.0056,6111
+electronic,emotion,1,positive_emotion,0.0092,6111
+electronic,emotion,2,negative_emotion,0.0136,6111
+reggae,top_category,1,friends,0.01,4168
+reggae,top_category,2,speaking,0.009,4168
+reggae,top_category,3,love,0.0075,4168
+reggae,top_category,4,optimism,0.0075,4168
+reggae,top_category,5,children,0.0071,4168
+reggae,top_category,6,listen,0.0063,4168
+reggae,top_category,7,movement,0.0061,4168
+reggae,top_category,8,violence,0.0061,4168
+reggae,top_category,9,body,0.0061,4168
+reggae,top_category,10,pain,0.006,4168
+reggae,emotion,1,positive_emotion,0.0102,4168
+reggae,emotion,2,negative_emotion,0.0116,4168
